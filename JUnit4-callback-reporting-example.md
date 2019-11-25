@@ -53,4 +53,4 @@ Send finish request for `TestItem` using `ItemTreeReporter` `finishItem` method:
 				.blockingAwait();
 	}
 
-`TestItem` finish method returns `Maybe<String>` so should either provide consumer for result or use `blockingAwait` to provide request sending before test run finish (application termination).
+`TestItem` finish method returns `Maybe<String>` so you should either provide consumer for result or use `blockingAwait` to provide request sending before test run finish (application termination).
