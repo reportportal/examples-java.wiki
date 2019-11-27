@@ -1,4 +1,4 @@
 * Callback reporting
-  * [[JUnit4 example]]
-  * [[JUnit5 example]]
-  * [[TestNG example]]
+  * [[JUnit4 callback reporting example]]
+  * [[JUnit5 callback reporting example]]
+  * [[TestNG callback reporting example]]
