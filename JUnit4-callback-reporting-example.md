@@ -40,7 +40,7 @@ Send `Log` using [ItemTreeReporter](https://github.com/reportportal/client-java/
 				testItemLeaves.get(0)
 		);
 	}
-
+```
 Send finish request for `TestItem` using `ItemTreeReporter` `finishItem` method:
 ```java
     private static void changeStatus() {
