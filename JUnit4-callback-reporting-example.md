@@ -31,7 +31,7 @@ Define `JUnit @AfterClass` method and apply your logic to required `TestItemLeaf
 	}
 ```
 Send `Log` using [ItemTreeReporter](https://github.com/reportportal/client-java/wiki/Item-tree-reporter) `sendLog` method:
-```
+```java
     private static void attachLog() {
 		ItemTreeReporter.sendLog(REPORT_PORTAL.getClient(),
 				"ERROR",
